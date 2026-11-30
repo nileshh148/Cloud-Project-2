@@ -1,0 +1,9 @@
+flowchart TD
+    U["Website visitor"] -->|"HTTP :80"| SG["EC2 Security Group<br/>Inbound TCP 80"]
+    SG --> EC2["Amazon EC2<br/>Ubuntu Server 24.04"]
+    EC2 --> N["Nginx web server"]
+    N --> H["Custom HTML webpage"]
+    EC2 -. "IAM instance role" .-> IAM["CloudWatchAgentServerPolicy"]
+    AG["CloudWatch Agent<br/>Memory + root disk metrics"] -->|"Custom metrics"| CW["Amazon CloudWatch"]
+    EC2 -->|"Basic CPU / network metrics"| CW
+    EC2 --> AG
