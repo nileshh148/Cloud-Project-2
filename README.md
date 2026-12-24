@@ -2,7 +2,6 @@
 
 A hands-on cloud operations lab using Amazon EC2, Ubuntu Linux, Nginx and Amazon CloudWatch. The project focuses on deploying a Linux web server, administering it, monitoring system health and practising troubleshooting.
 
-> **Evidence note:** Add your own redacted AWS screenshots to the `screenshots/` folder before treating every step as independently evidenced. Only describe CloudWatch metrics and alarms as verified if you confirmed their data/state in your AWS console.
 
 ## Architecture
 
